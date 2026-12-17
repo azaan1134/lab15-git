@@ -1,6 +1,6 @@
 # Лаб 15 — Git workflow, PR review, CI
 
-- **Овог нэр:** С. Азжаргад
+- **Овог нэр:** С. Азжаргал
 - **Оюутны код:** B232270052
 - **GitHub:** azaan1134 — https://github.com/azaan1134/lab15-git
 - **Хувилбар:** ганцаарчилсан (хамтрагчгүй) — өөрийн review + AI review (`review-ai.md`)
